@@ -1,0 +1,35 @@
+---
+title: "German Notes"
+subtitle: "Study notes for German"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# German Notes
+### Study notes for German
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [German Notes](https://germannotes.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Study notes and learning material for German: alphabet and pronunciation, core vocabulary, grammar patterns, and reading practice.
+
+## What you will find
+
+- Alphabet & pronunciation
+- Core vocabulary
+- Grammar patterns
+- Reading practice
+- Cultural notes
